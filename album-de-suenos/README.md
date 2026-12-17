@@ -2,7 +2,7 @@
 
 Un vision board donde cada sueño es una estampilla. Sirve para una persona o para una pareja.
 
-**[Abrir el álbum](https://jaguirre01.github.io/JASpace/album-de-suenos/)** | **[Manual de uso](https://jaguirre01.github.io/JASpace/album-de-suenos/manual/)**
+**[Descargar el proyecto](https://github.com/jaguirre01/JASpace/archive/refs/heads/main.zip)** | **[Manual de uso](https://jaguirre01.github.io/JASpace/album-de-suenos/manual/)** | **[Prompts](https://github.com/jaguirre01/JASpace/blob/main/album-de-suenos/PROMPT.md)**
 
 ![El álbum en pareja](docs/captura.png)
 
@@ -12,9 +12,17 @@ Un vision board donde cada sueño es una estampilla. Sirve para una persona o pa
 - Los datos son un archivo JSON que es tuyo. No hay cuentas, servidor propio ni rastreo.
 - Funciona en celular y computadora, se instala como aplicación y abre sin internet.
 
-## Probarlo en tu computadora
+## Descargarlo
 
-No necesita instalación ni compilación. Desde la carpeta del proyecto:
+1. [Descarga el proyecto](https://github.com/jaguirre01/JASpace/archive/refs/heads/main.zip) y extrae el ZIP.
+2. Abre la carpeta `album-de-suenos`.
+3. Haz doble clic en `index.html`. No hay que instalar nada ni crear una cuenta.
+
+Es tu propia copia: tus datos se quedan en tu navegador. Para usarla en el teléfono, publícala con los pasos de abajo.
+
+## Probarlo con un servidor local
+
+Hace falta para probar la instalación y el uso sin internet. Desde la carpeta del proyecto:
 
 ```bash
 python3 -m http.server 8000
@@ -60,6 +68,7 @@ js/ilustraciones.js     16 dibujos en SVG
 js/modelo.js            Áreas, validación del JSON y operaciones
 js/ejemplos.js          Sueños de ejemplo
 js/nube.js              Sincronización con GitHub
+js/sitio.js             Direcciones de solo descarga
 js/app.js               Pantalla y eventos
 datos/ejemplo.json      Álbum de muestra
 datos/esquema.json      Esquema del JSON
@@ -74,7 +83,7 @@ PROMPT.md               Prompts para continuar o crear el tuyo
 - **Áreas:** la lista `AREAS` en `js/modelo.js`.
 - **Colores:** las variables al inicio de `css/estilos.css`.
 - **Ilustraciones:** agrega una entrada en `js/ilustraciones.js`.
-- **Enlaces:** cambia `jaguirre01` por tu usuario en `index.html` y `manual/index.html`.
+- **Enlaces:** cambia `jaguirre01` por tu usuario en `index.html`, `js/app.js` y `manual/index.html`.
 - **Pruebas:** `node --test`.
 
 Al publicar un cambio, sube el número de `CACHE` en `sw.js` para que llegue a quienes ya lo instalaron.

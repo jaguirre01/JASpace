@@ -101,6 +101,7 @@ dialog[open]{animation:abre .28s}@keyframes abre{from{transform:translateY(26px)
 #aviso:popover-open{display:flex}
 #aviso button{min-height:32px;padding:0 8px;color:#a3214b;text-decoration:underline}
 @media(min-width:700px){.dos{grid-template-columns:1fr 1fr}#dver .cuerpo{display:grid;grid-template-columns:5fr 7fr}#dver .arte{height:auto;min-height:420px}}
+[data-sitio=descarga] [data-local],[data-sitio=descarga] #bienvenida{display:none!important}
 /* Bienvenida */
 #bienvenida{min-height:100dvh;display:grid;align-content:center;gap:28px;padding-block:32px}
 #bienvenida header{display:grid;gap:12px;max-width:640px}

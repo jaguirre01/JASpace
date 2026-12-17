@@ -1,5 +1,6 @@
 /* Pantalla: pinta el álbum y convierte cada acción en una operación del modelo. */
 (()=>{
+if(document.documentElement.dataset.sitio)return; // ver js/sitio.js
 const {ARTE,dibujo,AREAS,area,norm,nuevoId,iso,fecha,nuevo,normalizar,aplicar,avance,copia,ejemplos,nube,MAX_FOTO}=Album;
 const $=i=>document.getElementById(i), esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const enClaude=!!window.claude?.use; // vista previa dentro de Claude: sin red ni descargas directas
@@ -132,10 +133,10 @@ $('fnube').onsubmit=async e=>{e.preventDefault();const b=$('bconectar');b.disabl
  b.disabled=false;b.textContent='Conectar'};
 $('bdesconectar').onclick=()=>{desconectar();$('ddatos').close();pintar();avisar('Este dispositivo dejó de sincronizar. Tu álbum sigue aquí.')};
 $('bahora').onclick=()=>{$('ddatos').close();sincronizar()};
-$('bcompartir').onclick=async()=>{try{await navigator.clipboard.writeText(nube.enlace(con));avisar('Enlace copiado')}catch{avisar('El navegador no dejó copiar el enlace')}};
+$('bcompartir').onclick=async()=>{if(location.protocol==='file:')return avisar('Este enlace funciona cuando publicas tu copia en internet. El README explica cómo.');try{await navigator.clipboard.writeText(nube.enlace(con));avisar('Enlace copiado')}catch{avisar('El navegador no dejó copiar el enlace')}};
 
-/* Recomendar: comparte solo la dirección de la aplicación, nunca los datos. */
-$('brecomendar').onclick=async()=>{const url=location.origin+location.pathname,text='Pon tus sueños a la vista con Álbum de sueños. Es gratis y sirve para ti o en pareja.';
+/* Recomendar: comparte la dirección de descarga, nunca los datos. */
+$('brecomendar').onclick=async()=>{const url='https://github.com/jaguirre01/JASpace',text='Pon tus sueños a la vista con Álbum de sueños. Descarga tu copia gratis, para ti o en pareja.';
  if(navigator.share)try{return await navigator.share({title:'Álbum de sueños',text,url})}catch(e){if(e.name==='AbortError')return}
  try{await navigator.clipboard.writeText(text+' '+url);avisar('Enlace copiado para compartir')}catch{avisar('El navegador no dejó copiar el enlace')}};
 

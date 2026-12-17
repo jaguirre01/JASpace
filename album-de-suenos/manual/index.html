@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#4a0f2b">
 <link rel="icon" href="../iconos/icono.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../css/estilos.css">
+<script src="../js/sitio.js"></script>
 <style>
 .boton.sol{color:var(--tinta);border-radius:22px;text-decoration:none;padding:0 20px}
 #arriba{display:grid;gap:20px;justify-items:start;padding-bottom:40px}#arriba p{font-size:clamp(17px,2vw,20px);max-width:46ch;color:#f6dbe3}
@@ -25,10 +26,14 @@ nav.fila{width:100%}nav a{flex:none;display:flex;align-items:center;min-height:4
 <header class="banda" id="arriba">
   <h1>Cómo usar tu álbum</h1>
   <p>Cinco minutos para empezar y veinte al mes para mantenerlo vivo.</p>
-  <a class="boton sol" href="../">Abrir el álbum</a>
-  <nav class="fila" aria-label="Secciones"><a href="#empezar">Empezar</a><a href="#sueno">Agregar un sueño</a><a href="#avanzar">Avanzar</a><a href="#cita-mes">La cita del mes</a><a href="#instalar">Instalar</a><a href="#copia">Guardar una copia</a><a href="#pareja">Compartir en pareja</a><a href="#preguntas">Preguntas</a></nav>
+  <a class="boton sol" href="https://github.com/jaguirre01/JASpace/archive/refs/heads/main.zip">Descargar el proyecto</a>
+  <nav class="fila" aria-label="Secciones"><a href="#descargar">Descargar</a><a href="#empezar">Empezar</a><a href="#sueno">Agregar un sueño</a><a href="#avanzar">Avanzar</a><a href="#cita-mes">La cita del mes</a><a href="#instalar">En el teléfono</a><a href="#copia">Guardar una copia</a><a href="#pareja">Compartir en pareja</a><a href="#preguntas">Preguntas</a></nav>
 </header>
 <main>
+<section class="banda sol" id="descargar"><div class="parte" style="align-items:start">
+  <div><h2>Descarga tu copia</h2><p>El proyecto es tuyo desde que lo descargas: funciona en tu computadora, sin internet, sin instalar nada y sin crear una cuenta.</p><p><a class="boton oscuro" style="border-radius:22px;text-decoration:none;padding:0 20px;color:#fff" href="https://github.com/jaguirre01/JASpace/archive/refs/heads/main.zip">Descargar el proyecto</a></p></div>
+  <ol><li>Descarga el archivo ZIP.</li><li>Haz clic derecho sobre él y elige Extraer todo.</li><li>Abre la carpeta album-de-suenos.</li><li>Haz doble clic en index.html. Se abre en tu navegador.</li><li>No muevas ni renombres la carpeta después, porque el navegador podría no encontrar tu álbum. Guarda copias en Mis datos.</li></ol>
+</div></section>
 <section class="banda claro" id="empezar"><div class="parte">
   <div><h2>Elige para quién es</h2><p>Escoge Para mí o En pareja, escribe los nombres y toca Empezar mi álbum.</p><p>Si prefieres mirar antes, toca Verlo con ejemplos. Los quitas después en Mis datos, con Empezar en blanco.</p><p>Puedes cambiar de un modo al otro en Personalizar. No se borra nada.</p></div>
   <div class="sombra"><div class="sello"><img src="inicio.jpg" width="390" height="760" alt="Pantalla de bienvenida con las opciones Para mí y En pareja"></div></div>
@@ -46,11 +51,11 @@ nav.fila{width:100%}nav a{flex:none;display:flex;align-items:center;min-height:4
   <div class="sombra"><div class="sello"><img src="cita.jpg" width="390" height="760" loading="lazy" alt="Sección de la cita del mes con tres preguntas y los momentos guardados"></div></div>
 </div></section>
 <section class="banda claro" id="instalar"><div class="parte" style="align-items:start">
-  <div><h2>Ponlo en tu pantalla de inicio</h2><p>Queda como una aplicación más y abre sin internet.</p><p><b>Android, con Chrome:</b> abre el menú de tres puntos y toca Agregar a la pantalla principal.</p><p><b>iPhone, con Safari:</b> toca Compartir y luego Agregar a inicio. Hazlo antes de llenar tu álbum: la aplicación instalada guarda sus datos aparte de Safari.</p><p><b>Computadora, con Chrome o Edge:</b> toca el icono de instalar en la barra de direcciones.</p></div>
-  <div id="copia"><h2>Guarda una copia</h2><p>Tu álbum vive en el navegador donde lo creaste. Si borras los datos del navegador, se pierde.</p><p>En Mis datos toca Descargar copia y guarda el archivo en un lugar seguro. Hazlo después de cada cita del mes.</p><p>Para pasarlo a otro teléfono, abre la aplicación ahí, toca Ya tengo una copia de mi álbum y elige ese archivo.</p></div>
+  <div><h2>Llévalo en tu teléfono</h2><p>La copia descargada funciona en la computadora. Para tenerla en el teléfono, <a href="https://github.com/jaguirre01/JASpace/blob/main/album-de-suenos/README.md#publicar-tu-propia-copia-con-github-pages">publica tu propia copia gratis</a> y abre tu dirección ahí.</p><p><b>Android, con Chrome:</b> abre el menú de tres puntos y toca Agregar a la pantalla principal.</p><p><b>iPhone, con Safari:</b> toca Compartir y luego Agregar a inicio. Hazlo antes de llenar tu álbum: la aplicación instalada guarda sus datos aparte de Safari.</p><p><b>Computadora, con Chrome o Edge:</b> toca el icono de instalar en la barra de direcciones.</p></div>
+  <div id="copia"><h2>Guarda una copia</h2><p>Tu álbum vive en el navegador donde lo creaste. Si borras los datos del navegador, se pierde.</p><p>En Mis datos toca Descargar copia y guarda el archivo en un lugar seguro. Hazlo después de cada cita del mes.</p><p>Para pasarlo a otro dispositivo, abre la aplicación ahí, toca Ya tengo una copia de mi álbum y elige ese archivo.</p></div>
 </div></section>
 <section class="banda" id="pareja"><div class="parte inv">
-  <div><h2>Compártelo en pareja</h2><p>Pueden usar un solo teléfono, pasarse la copia o tener el álbum sincronizado en los dos.</p><p>Para sincronizarlo, uno de los dos necesita una cuenta gratuita de GitHub:</p><ol><li>Crea un <a style="color:inherit" href="https://github.com/new">repositorio privado</a>, por ejemplo mi-album.</li><li>Crea un <a style="color:inherit" href="https://github.com/settings/personal-access-tokens/new">token de acceso detallado</a> limitado a ese repositorio, con permiso Contents en lectura y escritura.</li><li>En Mis datos, pega el repositorio y el token, y toca Conectar.</li><li>Toca Copiar enlace para mi pareja y envíaselo por un chat privado.</li></ol><p>Ese enlace lleva la llave del álbum. No lo publiques.</p></div>
+  <div><h2>Compártelo en pareja</h2><p>Pueden usar una misma computadora, pasarse la copia o tener el álbum sincronizado en dos dispositivos.</p><p>Para sincronizarlo, uno de los dos necesita una cuenta gratuita de GitHub:</p><ol><li>Crea un <a style="color:inherit" href="https://github.com/new">repositorio privado</a>, por ejemplo mi-album.</li><li>Crea un <a style="color:inherit" href="https://github.com/settings/personal-access-tokens/new">token de acceso detallado</a> limitado a ese repositorio, con permiso Contents en lectura y escritura.</li><li>En Mis datos, pega el repositorio y el token, y toca Conectar.</li><li>Toca Copiar enlace para mi pareja y envíaselo por un chat privado. Este enlace necesita que tu copia esté publicada.</li></ol><p>Ese enlace lleva la llave del álbum. No lo publiques.</p></div>
   <div class="sombra"><div class="sello"><img src="datos.jpg" width="390" height="760" loading="lazy" alt="Ventana Mis datos con la copia en archivo y la sincronización"></div></div>
 </div></section>
 <section class="banda claro" id="preguntas"><h2 style="margin-bottom:26px">Preguntas frecuentes</h2><div id="dudas">
@@ -62,6 +67,6 @@ nav.fila{width:100%}nav a{flex:none;display:flex;align-items:center;min-height:4
   <div><h3>Encontré un error o tengo una idea</h3><p>Cuéntala en la <a href="https://github.com/jaguirre01/JASpace/issues">sección Issues</a> del repositorio. No pegues ahí tu álbum ni tu token.</p></div>
 </div></section>
 </main>
-<footer class="banda"><span>Si te sirvió, pásaselo a alguien que tenga un sueño pendiente.</span><a class="boton sol" href="../">Abrir el álbum</a></footer>
+<footer class="banda"><span>Si te sirvió, recomiéndaselo a alguien que tenga un sueño pendiente.</span><a class="boton" data-local href="../index.html">Volver a mi álbum</a><a class="boton sol" href="https://github.com/jaguirre01/JASpace/archive/refs/heads/main.zip">Descargar el proyecto</a></footer>
 </body>
 </html>
