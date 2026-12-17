@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "modo": "pareja",
+  "ajustes": {
+    "titulo": "Nuestro 2027",
+    "frase": "Lo que soñamos juntos también lo planeamos juntos.",
+    "anio": 2027,
+    "cita": "domingo",
+    "p1": "Alex",
+    "p2": "Sam"
+  },
+  "suenos": [
+    {
+      "id": "ej1",
+      "titulo": "Ver el amanecer desde un volcán",
+      "area": "Experiencias",
+      "de": "juntos",
+      "porque": "Para empezar el año mirando lejos, los dos.",
+      "fecha": "2027-02-20",
+      "grande": true,
+      "ilustracion": "volcan",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej1-1",
+          "texto": "Elegir la fecha",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej1-2",
+          "texto": "Reservar guía",
+          "fecha": "2027-01-25",
+          "listo": false
+        },
+        {
+          "id": "ej1-3",
+          "texto": "Comprar linternas",
+          "fecha": "2027-02-06",
+          "listo": false
+        },
+        {
+          "id": "ej1-4",
+          "texto": "Subir juntos",
+          "fecha": "2027-02-20",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej2",
+      "titulo": "Una cena sin teléfonos cada semana",
+      "area": "Relaciones",
+      "de": "juntos",
+      "porque": "Dos horas a la semana que son solo nuestras.",
+      "fecha": "2027-06-30",
+      "grande": false,
+      "ilustracion": "cena",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej2-1",
+          "texto": "Escoger el día fijo",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej2-2",
+          "texto": "Cumplir el primer mes",
+          "fecha": "2027-01-31",
+          "listo": false
+        },
+        {
+          "id": "ej2-3",
+          "texto": "Llegar a seis meses",
+          "fecha": "2027-06-30",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej3",
+      "titulo": "Leer doce libros",
+      "area": "Crecimiento personal",
+      "de": "p1",
+      "porque": "Uno al mes, y contarle el mejor al otro.",
+      "fecha": "2027-12-16",
+      "grande": false,
+      "ilustracion": "libro",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej3-1",
+          "texto": "Hacer la lista",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej3-2",
+          "texto": "Terminar el primero",
+          "fecha": "2027-01-31",
+          "listo": false
+        },
+        {
+          "id": "ej3-3",
+          "texto": "Llegar a seis",
+          "fecha": "2027-06-30",
+          "listo": false
+        },
+        {
+          "id": "ej3-4",
+          "texto": "Llegar a doce",
+          "fecha": "2027-12-16",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej4",
+      "titulo": "Tomar un curso de fotografía",
+      "area": "Crecimiento personal",
+      "de": "p2",
+      "porque": "Para guardar bien lo que vamos a vivir.",
+      "fecha": "2027-05-15",
+      "grande": false,
+      "ilustracion": "camara",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej4-1",
+          "texto": "Comparar cursos",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej4-2",
+          "texto": "Definir el presupuesto",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej4-3",
+          "texto": "Inscribirse",
+          "fecha": "2027-02-10",
+          "listo": false
+        },
+        {
+          "id": "ej4-4",
+          "texto": "Entregar el proyecto final",
+          "fecha": "2027-05-15",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej5",
+      "titulo": "Un viaje juntos fuera del país",
+      "area": "Experiencias",
+      "de": "juntos",
+      "porque": "Conocer un lugar nuevo para los dos al mismo tiempo.",
+      "fecha": "2027-08-14",
+      "grande": true,
+      "ilustracion": "avion",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej5-1",
+          "texto": "Escoger tres destinos",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej5-2",
+          "texto": "Votar por uno",
+          "fecha": "2027-01-17",
+          "listo": false
+        },
+        {
+          "id": "ej5-3",
+          "texto": "Reunir la mitad del dinero",
+          "fecha": "2027-04-30",
+          "listo": false
+        },
+        {
+          "id": "ej5-4",
+          "texto": "Comprar boletos",
+          "fecha": "2027-05-20",
+          "listo": false
+        },
+        {
+          "id": "ej5-5",
+          "texto": "Despegar",
+          "fecha": "2027-08-14",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej6",
+      "titulo": "Liderar mi primer proyecto",
+      "area": "Trabajo",
+      "de": "p1",
+      "porque": "Que el equipo crezca y yo con él.",
+      "fecha": "2027-09-30",
+      "grande": false,
+      "ilustracion": "lampara",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej6-1",
+          "texto": "Pedir retroalimentación",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej6-2",
+          "texto": "Proponer una idea",
+          "fecha": "2027-01-20",
+          "listo": false
+        },
+        {
+          "id": "ej6-3",
+          "texto": "Presentar resultados",
+          "fecha": "2027-06-25",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej7",
+      "titulo": "Dar el siguiente paso en mi carrera",
+      "area": "Trabajo",
+      "de": "p2",
+      "porque": "Porque ya es momento de ir por más.",
+      "fecha": "2027-10-29",
+      "grande": false,
+      "ilustracion": "escalera",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej7-1",
+          "texto": "Actualizar el currículum",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej7-2",
+          "texto": "Hablar con mi jefatura",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej7-3",
+          "texto": "Definir el puesto que quiero",
+          "fecha": "2027-02-26",
+          "listo": false
+        },
+        {
+          "id": "ej7-4",
+          "texto": "Aplicar",
+          "fecha": "2027-06-11",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej8",
+      "titulo": "Correr 10 kilómetros",
+      "area": "Salud",
+      "de": "p1",
+      "porque": "Energía para todo lo demás.",
+      "fecha": "2027-07-18",
+      "grande": false,
+      "ilustracion": "camino",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej8-1",
+          "texto": "Comprar tenis",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej8-2",
+          "texto": "Correr 3 km sin parar",
+          "fecha": "2027-02-14",
+          "listo": false
+        },
+        {
+          "id": "ej8-3",
+          "texto": "Correr 5 km",
+          "fecha": "2027-04-18",
+          "listo": false
+        },
+        {
+          "id": "ej8-4",
+          "texto": "Inscribirse en la carrera",
+          "fecha": "2027-05-30",
+          "listo": false
+        },
+        {
+          "id": "ej8-5",
+          "texto": "Cruzar la meta",
+          "fecha": "2027-07-18",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej9",
+      "titulo": "Fondo de viajes",
+      "area": "Dinero y hogar",
+      "de": "juntos",
+      "porque": "Viajar sin regresar con deudas.",
+      "fecha": "2027-07-31",
+      "grande": false,
+      "ilustracion": "frasco",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej9-1",
+          "texto": "Abrir la cuenta",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej9-2",
+          "texto": "Primer aporte",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej9-3",
+          "texto": "Llegar al 25%",
+          "fecha": "2027-02-28",
+          "listo": false
+        },
+        {
+          "id": "ej9-4",
+          "texto": "Llegar al 50%",
+          "fecha": "2027-04-30",
+          "listo": false
+        },
+        {
+          "id": "ej9-5",
+          "texto": "Meta completa",
+          "fecha": "2027-07-31",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej10",
+      "titulo": "Dormir ocho horas",
+      "area": "Salud",
+      "de": "p2",
+      "porque": "Despertar con ganas, no con sueño.",
+      "fecha": "2027-03-31",
+      "grande": false,
+      "ilustracion": "luna",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej10-1",
+          "texto": "Cargar el teléfono fuera del cuarto",
+          "fecha": "2027-01-04",
+          "listo": false
+        },
+        {
+          "id": "ej10-2",
+          "texto": "Dos semanas seguidas",
+          "fecha": "2027-01-31",
+          "listo": false
+        },
+        {
+          "id": "ej10-3",
+          "texto": "Tres meses de hábito",
+          "fecha": "2027-03-31",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej11",
+      "titulo": "Aprender a surfear",
+      "area": "Experiencias",
+      "de": "juntos",
+      "porque": "Hacer algo nuevo y reírnos de las caídas.",
+      "fecha": "2027-04-03",
+      "grande": false,
+      "ilustracion": "playa",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej11-1",
+          "texto": "Buscar escuela",
+          "fecha": "2027-02-28",
+          "listo": false
+        },
+        {
+          "id": "ej11-2",
+          "texto": "Primera clase",
+          "fecha": "2027-03-13",
+          "listo": false
+        },
+        {
+          "id": "ej11-3",
+          "texto": "Pararse en la tabla",
+          "fecha": "2027-04-03",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej12",
+      "titulo": "Un rincón de la casa a nuestro gusto",
+      "area": "Dinero y hogar",
+      "de": "juntos",
+      "porque": "Un espacio que diga quiénes somos.",
+      "fecha": "2027-06-26",
+      "grande": false,
+      "ilustracion": "casa",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "",
+      "pasos": [
+        {
+          "id": "ej12-1",
+          "texto": "Guardar ideas",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej12-2",
+          "texto": "Definir presupuesto",
+          "fecha": "2027-03-06",
+          "listo": false
+        },
+        {
+          "id": "ej12-3",
+          "texto": "Comprar lo principal",
+          "fecha": "2027-05-08",
+          "listo": false
+        },
+        {
+          "id": "ej12-4",
+          "texto": "Estrenarlo",
+          "fecha": "2027-06-26",
+          "listo": false
+        }
+      ]
+    },
+    {
+      "id": "ej13",
+      "titulo": "Empezar nuestro álbum",
+      "area": "Relaciones",
+      "de": "juntos",
+      "porque": "Todo lo demás empieza por ponerlo a la vista.",
+      "fecha": "2026-12-16",
+      "grande": false,
+      "ilustracion": "tazas",
+      "foto": "",
+      "anio": 2027,
+      "cumplido": "2026-12-16",
+      "pasos": [
+        {
+          "id": "ej13-1",
+          "texto": "Escoger las áreas",
+          "fecha": "",
+          "listo": true
+        },
+        {
+          "id": "ej13-2",
+          "texto": "Pegar la primera estampilla",
+          "fecha": "",
+          "listo": true
+        }
+      ]
+    }
+  ],
+  "momentos": [
+    {
+      "id": "ejm1",
+      "fecha": "2026-12-16",
+      "texto": "El día que dejamos de decir \"algún día\" y lo pusimos a la vista."
+    }
+  ]
+}

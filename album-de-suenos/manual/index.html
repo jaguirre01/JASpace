@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manual del Álbum de sueños</title>
+<meta name="description" content="Cómo crear tu álbum, avanzar paso a paso, guardar una copia y compartirlo con tu pareja.">
+<meta name="theme-color" content="#4a0f2b">
+<link rel="icon" href="../iconos/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/estilos.css">
+<style>
+.boton.sol{color:var(--tinta);border-radius:22px;text-decoration:none;padding:0 20px}
+#arriba{display:grid;gap:20px;justify-items:start;padding-bottom:40px}#arriba p{font-size:clamp(17px,2vw,20px);max-width:46ch;color:#f6dbe3}
+nav.fila{width:100%}nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid #ffffff40;border-radius:22px;color:#fff;text-decoration:none;font-weight:600}
+.parte{display:grid;gap:26px;align-items:center}.parte .sello{width:min(100%,330px);justify-self:center;--r:6px}.parte img{display:block;width:100%;height:auto}
+.parte h2{margin-bottom:14px}.parte p,.parte ul{max-width:54ch;margin:0 0 12px}.parte ul,.parte ol{padding-left:1.2em}.parte li{margin-bottom:8px}
+.claro{background:var(--rosa);color:var(--tinta)}.hondo{background:var(--hondo)}
+.sombra{filter:drop-shadow(0 8px 12px #16020b70);display:grid}
+#dudas{display:grid;gap:22px 48px}#dudas h3{font-size:21px;margin-bottom:6px}#dudas p{max-width:56ch}
+.claro a,.sol a{color:inherit}
+@media(min-width:800px){.parte{grid-template-columns:1fr 1fr;gap:64px}.parte.inv>:first-child{order:2}#dudas{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="banda" id="arriba">
+  <h1>Cómo usar tu álbum</h1>
+  <p>Cinco minutos para empezar y veinte al mes para mantenerlo vivo.</p>
+  <a class="boton sol" href="../">Abrir el álbum</a>
+  <nav class="fila" aria-label="Secciones"><a href="#empezar">Empezar</a><a href="#sueno">Agregar un sueño</a><a href="#avanzar">Avanzar</a><a href="#cita-mes">La cita del mes</a><a href="#instalar">Instalar</a><a href="#copia">Guardar una copia</a><a href="#pareja">Compartir en pareja</a><a href="#preguntas">Preguntas</a></nav>
+</header>
+<main>
+<section class="banda claro" id="empezar"><div class="parte">
+  <div><h2>Elige para quién es</h2><p>Escoge Para mí o En pareja, escribe los nombres y toca Empezar mi álbum.</p><p>Si prefieres mirar antes, toca Verlo con ejemplos. Los quitas después en Mis datos, con Empezar en blanco.</p><p>Puedes cambiar de un modo al otro en Personalizar. No se borra nada.</p></div>
+  <div class="sombra"><div class="sello"><img src="inicio.jpg" width="390" height="760" alt="Pantalla de bienvenida con las opciones Para mí y En pareja"></div></div>
+</div></section>
+<section class="banda hondo" id="sueno"><div class="parte inv">
+  <div><h2>Agrega un sueño</h2><p>Toca Agregar un sueño y responde cuatro cosas:</p><ul><li>Qué quieres lograr. Empieza con un verbo: ver, aprender, ahorrar.</li><li>Por qué importa. Es lo que vas a releer cuando te falten ganas.</li><li>Los pasos, de tres a cinco. Que el primero se pueda hacer esta semana.</li><li>La imagen. Escoge una ilustración o sube tu propia foto.</li></ul><p>Estampilla grande sirve para tus sueños principales. Uno o dos bastan.</p></div>
+  <div class="sombra"><div class="sello"><img src="agregar.jpg" width="390" height="760" loading="lazy" alt="Formulario para agregar un sueño con sus pasos"></div></div>
+</div></section>
+<section class="banda sol" id="avanzar"><div class="parte">
+  <div><h2>Avanza paso a paso</h2><p>Toca una estampilla para abrirla y marca lo que ya hiciste. El porcentaje sube solo, y el sol de la portada también.</p><p>En Lo que sigue están los próximos pasos de todos tus sueños, ordenados por fecha. Los atrasados salen en rojo.</p><p>Cuando lo logres, toca Marcar como cumplido y recibe su matasellos con la fecha. Si te equivocas, puedes quitarlo.</p></div>
+  <div class="sombra"><div class="sello"><img src="cumplido.jpg" width="390" height="760" loading="lazy" alt="Un sueño cumplido con su matasellos"></div></div>
+</div></section>
+<section class="banda hondo" id="cita-mes"><div class="parte inv">
+  <div><h2>Ten una cita al mes</h2><p>El álbum te propone un día fijo. Son veinte minutos para responder tres preguntas: qué avanzó, qué se atascó y cuál es el paso de este mes.</p><p>Ajusta o borra lo que ya no te mueve. Soltar un sueño también es avanzar.</p><p>Antes de cerrar, escribe un momento que no quieras olvidar. Se queda guardado en el álbum.</p></div>
+  <div class="sombra"><div class="sello"><img src="cita.jpg" width="390" height="760" loading="lazy" alt="Sección de la cita del mes con tres preguntas y los momentos guardados"></div></div>
+</div></section>
+<section class="banda claro" id="instalar"><div class="parte" style="align-items:start">
+  <div><h2>Ponlo en tu pantalla de inicio</h2><p>Queda como una aplicación más y abre sin internet.</p><p><b>Android, con Chrome:</b> abre el menú de tres puntos y toca Agregar a la pantalla principal.</p><p><b>iPhone, con Safari:</b> toca Compartir y luego Agregar a inicio. Hazlo antes de llenar tu álbum: la aplicación instalada guarda sus datos aparte de Safari.</p><p><b>Computadora, con Chrome o Edge:</b> toca el icono de instalar en la barra de direcciones.</p></div>
+  <div id="copia"><h2>Guarda una copia</h2><p>Tu álbum vive en el navegador donde lo creaste. Si borras los datos del navegador, se pierde.</p><p>En Mis datos toca Descargar copia y guarda el archivo en un lugar seguro. Hazlo después de cada cita del mes.</p><p>Para pasarlo a otro teléfono, abre la aplicación ahí, toca Ya tengo una copia de mi álbum y elige ese archivo.</p></div>
+</div></section>
+<section class="banda" id="pareja"><div class="parte inv">
+  <div><h2>Compártelo en pareja</h2><p>Pueden usar un solo teléfono, pasarse la copia o tener el álbum sincronizado en los dos.</p><p>Para sincronizarlo, uno de los dos necesita una cuenta gratuita de GitHub:</p><ol><li>Crea un <a style="color:inherit" href="https://github.com/new">repositorio privado</a>, por ejemplo mi-album.</li><li>Crea un <a style="color:inherit" href="https://github.com/settings/personal-access-tokens/new">token de acceso detallado</a> limitado a ese repositorio, con permiso Contents en lectura y escritura.</li><li>En Mis datos, pega el repositorio y el token, y toca Conectar.</li><li>Toca Copiar enlace para mi pareja y envíaselo por un chat privado.</li></ol><p>Ese enlace lleva la llave del álbum. No lo publiques.</p></div>
+  <div class="sombra"><div class="sello"><img src="datos.jpg" width="390" height="760" loading="lazy" alt="Ventana Mis datos con la copia en archivo y la sincronización"></div></div>
+</div></section>
+<section class="banda claro" id="preguntas"><h2 style="margin-bottom:26px">Preguntas frecuentes</h2><div id="dudas">
+  <div><h3>¿Cuánto cuesta?</h3><p>Nada. El código es abierto y cualquiera puede usarlo o modificarlo.</p></div>
+  <div><h3>¿Quién puede ver mis sueños?</h3><p>Quien use tu dispositivo. No hay servidor propio ni estadísticas. Si sincronizas, también quien tenga acceso a tu repositorio privado o a tu enlace.</p></div>
+  <div><h3>¿Qué pasa cuando termina el año?</h3><p>En Personalizar cambia el año y el título. El álbum anterior se queda guardado y lo abres con el selector de año.</p></div>
+  <div><h3>No sé qué sueños poner</h3><p>Escribe todo lo que se te ocurra y usa el <a href="https://github.com/jaguirre01/JASpace/blob/main/album-de-suenos/PROMPT.md">primer prompt</a> con un asistente de IA. Te devuelve un archivo listo para abrir.</p></div>
+  <div><h3>¿Puedo hacer mi propia versión?</h3><p>Sí. El <a href="https://github.com/jaguirre01/JASpace">repositorio</a> trae el código, las instrucciones y los prompts.</p></div>
+  <div><h3>Encontré un error o tengo una idea</h3><p>Cuéntala en la <a href="https://github.com/jaguirre01/JASpace/issues">sección Issues</a> del repositorio. No pegues ahí tu álbum ni tu token.</p></div>
+</div></section>
+</main>
+<footer class="banda"><span>Si te sirvió, pásaselo a alguien que tenga un sueño pendiente.</span><a class="boton sol" href="../">Abrir el álbum</a></footer>
+</body>
+</html>

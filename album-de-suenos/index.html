@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Álbum de sueños</title>
+<meta name="claude:search" content="Vision board en español donde cada sueño es una estampilla postal ilustrada, para una persona o para una pareja. Se agregan sueños con pasos y fotos, se filtra por área, y al cumplirlos reciben un matasellos. Guarda todo en un archivo JSON que se descarga y se vuelve a abrir. Fondo vino, papel blanco, ilustraciones planas de colores. Tablero de metas, álbum de sellos.">
+<meta name="description" content="Un vision board para una persona o para dos: cada sueño es una estampilla y tus datos son tuyos.">
+<link rel="canonical" href="https://jaguirre01.github.io/JASpace/album-de-suenos/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Álbum de sueños">
+<meta property="og:description" content="Un vision board para ti o en pareja. Gratis, sin cuentas y con tus datos en tus manos.">
+<meta property="og:url" content="https://jaguirre01.github.io/JASpace/album-de-suenos/">
+<meta property="og:image" content="https://jaguirre01.github.io/JASpace/album-de-suenos/promocion/vista-enlace.png">
+<meta property="og:locale" content="es_SV">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#4a0f2b">
+<link rel="icon" href="iconos/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="iconos/icono-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="persona1"><path d="M322 350c-2-32 4-54 26-56 22 2 28 24 28 58z" fill="#ffc93c"/><path d="M348 294c22 2 28 24 28 58h-16c4-28 0-48-12-58z" fill="#eaa520"/><circle cx="351" cy="276" r="15" fill="#2a0720"/><path d="M343 286h15v12h-15z" fill="#a85a3c"/></g>
+  <g id="persona2"><path d="M372 352c0-32 6-50 25-52 20 2 25 24 25 54z" fill="#ff6f55"/><path d="M397 300c20 2 25 24 25 54h-14c4-24 0-44-11-54z" fill="#d94a44"/><path d="M376 276c-2-14 8-22 19-21 13 1 18 12 17 26 2 14 2 24-3 34-8 4-22 4-28-1 2-12-4-24-5-38z" fill="#2a0720"/></g>
+  <g id="brazo"><path d="M327 330c18 14 40 14 62 2l3 9c-22 12-48 12-68 0z" fill="#a85a3c"/></g>
+  <path id="aro" d="M18 55a37 37 0 1 1 74 0 37 37 0 1 1-74 0"/>
+</defs></svg>
+
+<!-- Primera visita -->
+<section id="bienvenida" class="banda" hidden>
+  <header><h1>Álbum de sueños</h1><p>Cada sueño es una estampilla. Le pones pasos, la ves avanzar y, cuando lo cumples, recibe su matasellos.</p></header>
+  <form id="fbienvenida" style="display:contents">
+    <fieldset id="opciones" aria-label="¿Para quién es este álbum?">
+      <label><input type="radio" name="modo" value="individual" checked><span class="sello" style="display:block"><svg viewBox="240 190 220 170" aria-hidden="true"><rect x="240" y="190" width="220" height="120" fill="#ff8a5c"/><circle cx="300" cy="290" r="62" fill="#ffc974"/><circle cx="300" cy="290" r="42" fill="#fff0b8"/><rect x="240" y="290" width="220" height="70" fill="#c9506f"/><use href="#persona1"/><path d="M240 346q110-18 220 0v20H240z" fill="#35092a"/></svg><b>Para mí</b><small>Mis metas, a mi ritmo</small></span></label>
+      <label><input type="radio" name="modo" value="pareja"><span class="sello" style="display:block"><svg viewBox="240 190 220 170" aria-hidden="true"><rect x="240" y="190" width="220" height="120" fill="#ff8a5c"/><circle cx="320" cy="290" r="62" fill="#ffc974"/><circle cx="320" cy="290" r="42" fill="#fff0b8"/><rect x="240" y="290" width="220" height="70" fill="#c9506f"/><use href="#persona1"/><use href="#persona2"/><use href="#brazo"/><path d="M240 346q110-18 220 0v20H240z" fill="#35092a"/></svg><b>En pareja</b><small>Las tuyas, las mías y las nuestras</small></span></label>
+    </fieldset>
+    <div id="datosb">
+      <div class="dos"><label class="campo">Tu nombre<input id="b-p1" required maxlength="24" autocomplete="given-name"></label><label class="campo" id="cb2" hidden>El nombre de tu pareja<input id="b-p2" maxlength="24"></label></div>
+      <div class="acciones"><button class="sol" value="blanco">Empezar mi álbum</button><button class="borde" value="ejemplo">Verlo con ejemplos</button></div>
+      <p class="nota">Puedes cambiar de individual a pareja cuando quieras. Todo se guarda en este dispositivo, sin crear una cuenta. <button type="button" class="enlace" id="bimportar" style="min-height:28px">Ya tengo una copia de mi álbum</button></p>
+      <p class="nota"><a href="manual/">Cómo funciona</a></p>
+    </div>
+  </form>
+</section>
+
+<header id="inicio" class="banda" hidden>
+  <div id="barra"><span id="nombres"></span><button id="estado" type="button"></button></div>
+  <div id="heroe">
+    <div>
+      <h1 id="titulo"></h1>
+      <p id="frase"></p>
+      <div id="cuenta"></div>
+      <div class="acciones"><button class="sol" type="button" data-ir="nuevo">Agregar un sueño</button><button class="borde" type="button" data-ir="ajustes">Personalizar</button></div>
+    </div>
+    <div id="panorama" class="sello">
+      <svg viewBox="0 0 640 400" role="img" aria-label="El sol sale sobre el mar junto a un volcán. Sube con el avance del álbum.">
+        <defs>
+          <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2476b"/><stop offset=".55" stop-color="#ff8a5c"/><stop offset="1" stop-color="#ffd08a"/></linearGradient>
+          <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f58a72"/><stop offset="1" stop-color="#7c2a66"/></linearGradient>
+          <clipPath id="alto"><rect width="640" height="252"/></clipPath>
+        </defs>
+        <rect width="640" height="400" fill="url(#cielo)"/>
+        <g clip-path="url(#alto)"><g id="astro"><circle cx="250" cy="250" r="112" fill="#ffb765" opacity=".45"/><circle cx="250" cy="250" r="84" fill="#ffc974" opacity=".7"/><circle cx="250" cy="250" r="58" fill="#fff0b8"/></g></g>
+        <g fill="#ffe3c2"><path d="M40 92q18-22 44-12 14-24 44-12 24-6 34 16 22-2 26 12H32q-2-4 8-4z" opacity=".85"/><path d="M392 60q14-16 34-8 14-18 38-6 20-2 24 14H384q0-2 8 0z" opacity=".7"/></g>
+        <path d="M300 252 380 196 430 214 520 160 640 222v30z" fill="#c9506f"/>
+        <path d="M356 252C420 232 462 162 488 108q8-8 20-4 14-6 24 4c22 48 62 100 108 120v24z" fill="#8d2c5c"/>
+        <path d="M508 104q14-6 24 4c22 48 62 100 108 120v24H540q-6-80-32-148z" fill="#6b1d4b"/>
+        <path d="M488 108q8-8 20-4 14-6 24 4l10 22-14-8-8 14-12-16-10 12-10-8z" fill="#ffb98e"/>
+        <path d="M506 102c-6-16 10-22 4-38 14 6 16 18 10 26 12 0 8 10 4 14z" fill="#fff" opacity=".55"/>
+        <path d="M0 252V222q40-18 84-8 34-16 74 4 40 4 66 34z" fill="#b23f66"/>
+        <rect y="252" width="640" height="148" fill="url(#agua)"/>
+        <g stroke="#ffe3a6" stroke-linecap="round" stroke-width="5"><path d="M206 266h88M222 282h56M196 300h44M256 300h52M228 318h48"/></g>
+        <g stroke="#ffb59a" stroke-linecap="round" stroke-width="3" opacity=".6"><path d="M60 276h60M360 284h84M500 270h70M90 306h46M420 318h60"/></g>
+        <path d="M0 400V352c70-22 150-30 236-20 100-12 190 10 270 30 50 8 100 6 134 0v38z" fill="#35092a"/>
+        <path d="M0 352c70-22 150-30 236-20 100-12 190 10 270 30-120-14-190-22-270-18C150 336 70 344 0 362z" fill="#6b1d4b"/>
+        <use href="#persona1"/><g id="fig2"><use href="#persona2"/></g><g id="abrazo"><use href="#brazo"/></g>
+        <path d="M568 400c-4-60 0-100 14-138l7 2c-10 42-10 80-4 136z" fill="#24051a"/>
+        <g fill="#24051a"><path d="M586 262c-30-26-62-20-78 6 26-12 50-10 78-6z"/><path d="M586 262c-20-40-54-44-72-32 28 2 48 12 72 32z"/><path d="M586 262c0-40 24-58 54-54v14c-24 2-40 14-54 40z"/><path d="M586 262c24-22 40-22 54-16v18c-14-10-30-10-54-2z"/><path d="M586 262c20 6 34 22 34 48-10-24-20-36-34-48z"/></g>
+      </svg>
+      <div id="pie"><span data-uno="El sol sube con cada paso que cumples" data-dos="El sol sube con cada paso que cumplen"></span><b id="total"></b></div>
+    </div>
+  </div>
+</header>
+
+<main id="principal" hidden>
+<section id="tablero" class="banda">
+  <div class="cabeza"><h2 data-uno="Mis sueños" data-dos="Nuestros sueños"></h2><select id="anio" aria-label="Año del álbum"></select></div>
+  <div class="fila" id="quien" role="group" aria-label="De quién"></div>
+  <div class="fila" id="areas" role="group" aria-label="Área" style="margin-top:6px"></div>
+  <div id="album"></div>
+  <p id="nota">Estos sueños son ejemplos. Para quitarlos todos, abre <button type="button" class="enlace" data-ir="datos" style="min-height:28px">Mis datos</button> y elige Empezar en blanco.</p>
+</section>
+<section id="pasos" class="banda">
+  <div class="cabeza"><h2>Lo que sigue</h2><p id="resto"></p></div>
+  <div id="lista"></div>
+</section>
+<section id="cita" class="banda"><div>
+  <div><h2 data-uno="Mi cita del mes" data-dos="Nuestra cita del mes"></h2><p id="dia"></p><p data-uno="Veinte minutos a solas con el álbum abierto." data-dos="Veinte minutos, un café y el álbum abierto."></p>
+    <ol><li data-uno="¿Qué avanzó y cómo lo celebro?" data-dos="¿Qué avanzó y cómo lo celebramos?"></li><li data-uno="¿Qué se atascó? Lo ajusto o lo suelto." data-dos="¿Qué se atascó? Lo ajustamos o lo soltamos."></li><li data-uno="¿Cuál es el paso más importante de este mes?" data-dos="¿Cuál es el paso que damos juntos este mes?"></li></ol></div>
+  <div id="recuerdos"><h3 style="font-size:24px" data-uno="Momentos que guardo" data-dos="Momentos que guardamos"></h3>
+    <form id="fmomento"><textarea id="momento" required maxlength="400" aria-label="Nuevo momento" data-uno="Escribe algo que no quieras olvidar" data-dos="Escriban algo que no quieran olvidar"></textarea><button class="oscuro" style="justify-self:start">Guardar momento</button></form>
+    <div id="postales" style="display:grid;gap:10px"></div></div>
+</div></section>
+</main>
+<footer id="final" class="banda" hidden><span id="origen"></span><span class="acciones"><button class="borde" type="button" data-ir="datos">Mis datos</button><button class="borde" type="button" id="brecomendar">Recomendar</button><a class="boton" href="manual/">Manual</a><a class="boton" href="https://github.com/jaguirre01/JASpace" target="_blank" rel="noopener">Código</a></span></footer>
+
+<dialog id="dver" aria-labelledby="vtit"><div class="cuerpo"><div class="arte" id="varte"></div><div class="hoja" id="vinfo"></div></div></dialog>
+
+<dialog id="dform" aria-labelledby="ftit"><form class="hoja" id="fsueno">
+  <div class="tope"><h2 id="ftit"></h2><button type="button" class="cerrar" aria-label="Cerrar">×</button></div>
+  <label class="campo"><span data-uno="¿Qué quieres lograr?" data-dos="¿Qué quieren lograr?"></span><input id="f-titulo" required maxlength="80" placeholder="Ver el amanecer desde un volcán"></label>
+  <div class="dos"><label class="campo" id="cquien">¿De quién es?<select id="f-de"></select></label><label class="campo">Área<select id="f-area"></select></label></div>
+  <label class="campo">¿Por qué importa?<textarea id="f-porque" maxlength="300"></textarea></label>
+  <fieldset class="grupo"><legend>Pasos</legend><p class="nota">El avance sale de aquí. Entre tres y cinco pasos funcionan bien.</p><div id="f-pasos"></div><button type="button" class="tecla" id="bpaso" style="justify-self:start">Agregar paso</button></fieldset>
+  <div class="dos"><label class="campo">Fecha meta<input id="f-fecha" type="date"></label><label class="campo">Año del álbum<input id="f-anio" type="number" min="2000" max="2100" required></label></div>
+  <fieldset id="motivos"></fieldset>
+  <fieldset class="grupo"><legend>Foto propia</legend><div id="fotoahora"></div><input id="farchivo" type="file" accept="image/*" hidden></fieldset>
+  <label class="check"><input id="f-grande" type="checkbox">Estampilla grande</label>
+  <div class="acciones"><button class="oscuro">Guardar sueño</button></div>
+</form></dialog>
+
+<dialog id="dajustes" aria-labelledby="atit"><form class="hoja" id="fajustes">
+  <div class="tope"><h2 id="atit">Personalizar</h2><button type="button" class="cerrar" aria-label="Cerrar">×</button></div>
+  <fieldset class="grupo" id="amodos"><legend>Este álbum es</legend><div class="modo"><label><input type="radio" name="amodo" value="individual">Para mí</label><label><input type="radio" name="amodo" value="pareja">En pareja</label></div></fieldset>
+  <div class="dos"><label class="campo">Tu nombre<input id="a-p1" required maxlength="24"></label><label class="campo" id="cp2">Tu pareja<input id="a-p2" maxlength="24"></label></div>
+  <label class="campo">Título<input id="a-titulo" required maxlength="40"></label>
+  <label class="campo">Frase guía<textarea id="a-frase" maxlength="160"></textarea></label>
+  <div class="dos"><label class="campo">Año actual<input id="a-anio" type="number" min="2000" max="2100" required></label><label class="campo">La cita es el primer<select id="a-cita"><option>lunes<option>martes<option>miércoles<option>jueves<option>viernes<option>sábado<option>domingo</select></label></div>
+  <div class="acciones"><button class="oscuro">Guardar cambios</button></div>
+</form></dialog>
+
+<dialog id="ddatos" aria-labelledby="dtit"><div class="hoja">
+  <div class="tope"><h2 id="dtit">Mis datos</h2><button type="button" class="cerrar" aria-label="Cerrar">×</button></div>
+  <div class="caja"><h3 style="font-size:21px">Copia en un archivo</h3><p>Todo el álbum cabe en un archivo JSON. Guárdalo como respaldo o ábrelo en otro dispositivo.</p>
+    <div class="acciones"><button type="button" class="oscuro" id="bbajar">Descargar copia</button><button type="button" class="tecla" id="babrir">Abrir copia</button><button type="button" class="rojo" id="bvaciar">Empezar en blanco</button></div></div>
+  <div class="caja" id="conectada" hidden><h3 style="font-size:21px">Sincronización activa</h3><p>El álbum se guarda en <b id="crepo"></b> y se actualiza cada minuto.</p><p class="rojo" id="cfallo"></p>
+    <div class="acciones"><button type="button" class="oscuro" id="bcompartir" data-uno="Copiar enlace para mi otro dispositivo" data-dos="Copiar enlace para mi pareja"></button><button type="button" class="tecla" id="bahora">Sincronizar ahora</button><button type="button" class="tecla" id="bdesconectar">Desconectar</button></div>
+    <p class="nota">El enlace incluye el token. Quien lo tenga puede leer y cambiar este álbum, así que envíalo solo por un chat privado.</p></div>
+  <form class="caja" id="fnube"><h3 style="font-size:21px">Sincronizar entre dispositivos</h3><p>Opcional. Guarda el JSON en un repositorio privado de tu cuenta de GitHub.</p>
+    <details><summary>Cómo prepararlo</summary><ol><li>Crea un <a href="https://github.com/new" target="_blank" rel="noopener">repositorio</a> privado, por ejemplo mi-album.</li><li>Crea un <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">token de acceso detallado</a> limitado a ese único repositorio.</li><li>En los permisos del repositorio, pon Contents en lectura y escritura.</li><li>Pega los dos datos aquí. Si el repositorio ya tiene un álbum, reemplaza al de este dispositivo.</li></ol></details>
+    <label class="campo">Repositorio privado<input id="c-repo" required autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="usuario/mi-album"></label>
+    <label class="campo">Token<input id="c-token" type="password" required autocomplete="off"></label>
+    <div class="acciones"><button class="oscuro" id="bconectar">Conectar</button></div></form>
+  <p class="nota" id="avisoprevia" hidden>Esta es la vista previa. La sincronización entre dispositivos funciona cuando la aplicación está publicada en tu repositorio.</p>
+</div></dialog>
+
+<dialog id="dinv" aria-labelledby="ititulo"><div class="hoja">
+  <div class="tope"><h2 id="ititulo">Conectar este dispositivo</h2><button type="button" class="cerrar" aria-label="Cerrar">×</button></div>
+  <p>Este enlace abre el álbum guardado en <b id="irepo"></b>. Continúa solo si te lo envió alguien de confianza.</p><p class="nota" id="iaviso">Reemplazará al álbum que tienes aquí. Si quieres conservarlo, cancela y descarga una copia primero.</p>
+  <div class="acciones"><button type="button" class="oscuro" id="bunirme">Conectar</button><button type="button" class="tecla" id="bcancelar">Cancelar</button></div>
+</div></dialog>
+<input id="fjson" type="file" accept=".json,application/json" hidden>
+<div id="aviso" role="status" popover="manual"></div>
+
+<script src="js/ilustraciones.js"></script>
+<script src="js/modelo.js"></script>
+<script src="js/ejemplos.js"></script>
+<script src="js/nube.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

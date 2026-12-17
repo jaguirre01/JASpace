@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Álbum de sueños",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "modo": {
+      "enum": [
+        "individual",
+        "pareja"
+      ]
+    },
+    "ajustes": {
+      "type": "object",
+      "properties": {
+        "titulo": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "frase": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "anio": {
+          "type": "integer"
+        },
+        "cita": {
+          "enum": [
+            "lunes",
+            "martes",
+            "miércoles",
+            "jueves",
+            "viernes",
+            "sábado",
+            "domingo"
+          ]
+        },
+        "p1": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "Nombre de la primera persona"
+        },
+        "p2": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "Nombre de la segunda persona"
+        }
+      },
+      "required": [
+        "anio",
+        "p1"
+      ]
+    },
+    "suenos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[\\w-]{1,40}$"
+          },
+          "titulo": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "area": {
+            "type": "string",
+            "maxLength": 40,
+            "description": "Sugeridas: Relaciones, Experiencias, Crecimiento personal, Trabajo, Salud, Dinero y hogar"
+          },
+          "de": {
+            "enum": [
+              "p1",
+              "p2",
+              "juntos"
+            ],
+            "description": "En modo individual siempre p1"
+          },
+          "porque": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "fecha": {
+            "type": "string",
+            "description": "AAAA-MM-DD o vacío",
+            "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+          },
+          "grande": {
+            "type": "boolean"
+          },
+          "ilustracion": {
+            "enum": [
+              "",
+              "volcan",
+              "avion",
+              "playa",
+              "cena",
+              "frasco",
+              "casa",
+              "libro",
+              "escalera",
+              "lampara",
+              "camino",
+              "fruta",
+              "luna",
+              "tazas",
+              "camara",
+              "guitarra",
+              "perro"
+            ]
+          },
+          "foto": {
+            "type": "string",
+            "description": "Imagen en data: o enlace https, o vacío"
+          },
+          "anio": {
+            "type": "integer"
+          },
+          "cumplido": {
+            "type": "string",
+            "description": "Día en que se cumplió, o vacío",
+            "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+          },
+          "pasos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[\\w-]{1,40}$"
+                },
+                "texto": {
+                  "type": "string",
+                  "maxLength": 120
+                },
+                "fecha": {
+                  "type": "string",
+                  "description": "AAAA-MM-DD o vacío",
+                  "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+                },
+                "listo": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "texto"
+              ]
+            }
+          }
+        },
+        "required": [
+          "titulo",
+          "area",
+          "de",
+          "pasos"
+        ]
+      }
+    },
+    "momentos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[\\w-]{1,40}$"
+          },
+          "fecha": {
+            "type": "string",
+            "description": "AAAA-MM-DD o vacío",
+            "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$"
+          },
+          "texto": {
+            "type": "string",
+            "maxLength": 400
+          }
+        },
+        "required": [
+          "texto"
+        ]
+      }
+    }
+  },
+  "required": [
+    "version",
+    "modo",
+    "ajustes",
+    "suenos"
+  ]
+}

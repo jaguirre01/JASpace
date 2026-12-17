@@ -1,0 +1,6 @@
+# Datos personales: nunca van en el repositorio público
+album.json
+album-de-suenos-*.json
+.env
+node_modules/
+.DS_Store
